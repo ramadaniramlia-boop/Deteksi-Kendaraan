@@ -1,0 +1,20 @@
+Model penelitian, tidak diubah:
+  models/best.pt — milik pengguna, YOLOv8m Fine-Tuned.
+  SHA256 630a612796ae61480b89a16a2099ccaed92c2de65719f8f6c025b4e78635f43a
+
+Face detector:
+  models/face_yunet.onnx — OpenCV Zoo, YuNet 2023mar model.
+  Source: https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+  File: https://github.com/opencv/opencv_zoo/blob/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
+  SHA256 8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4
+  See upstream license and source documentation.
+
+License plate localization (not OCR):
+  models/license_plate.onnx — ml-debi/yolov8-license-plate-detection,
+  best.onnx revision 8062e8e.
+  Source: https://huggingface.co/ml-debi/yolov8-license-plate-detection/tree/8062e8e
+  SHA256 85d236280a1301ad98907947d284951dd2b20c23a6786ff50f7e6a8ec515bd50
+  The repository declares MIT; the exported model metadata states Ultralytics
+  AGPL-3.0 (https://ultralytics.com/license). The more restrictive model notice
+  is preserved. The code and weights are supplied for this local research use;
+  check upstream distribution/license terms before public hosting or commercialization.
