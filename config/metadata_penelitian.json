@@ -1,0 +1,92 @@
+{
+  "video": "/content/drive/MyDrive/Dataset Kendaraan Depan Kampus UHO/IMG_7313 (1).MOV",
+  "gt": "/content/drive/MyDrive/gt/gt.txt",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps_average": 47.70825939258734,
+  "frames": 6273,
+  "gt_annotations": 45739,
+  "gt_ids": 59,
+  "split": {
+    "latih": [
+      1,
+      2509
+    ],
+    "validasi": [
+      2510,
+      3450
+    ],
+    "uji": [
+      3451,
+      6273
+    ],
+    "penuh": [
+      1,
+      6273
+    ]
+  },
+  "roi": false,
+  "line": [
+    [
+      10,
+      900
+    ],
+    [
+      1340,
+      900
+    ]
+  ],
+  "deadband": 8.0,
+  "max_cross_gap_frames": 10,
+  "event_time_tolerance_frames": 36,
+  "event_space_tolerance_px": 100.0,
+  "seed": 42,
+  "iou_eval": 0.5,
+  "imgsz": 1536,
+  "raw_conf": 0.05,
+  "nms_iou": 0.6,
+  "baseline": {
+    "name": "asli",
+    "low": 0.1,
+    "high": 0.25,
+    "new": 0.25,
+    "buffer_seconds": 1.25,
+    "match": 0.8,
+    "fuse_score": true
+  },
+  "selection": {
+    "model": "fine_tuned",
+    "weights": "/content/drive/MyDrive/Dataset Kendaraan Depan Kampus UHO/HASIL_PENELITIAN_UHO/20261215_204016_391880/training/domain_yolov8m/weights/best.pt",
+    "tracker": {
+      "name": "stabil",
+      "low": 0.08,
+      "high": 0.3,
+      "new": 0.3,
+      "buffer_seconds": 1.5,
+      "match": 0.75,
+      "fuse_score": true
+    },
+    "det_conf": 0.25,
+    "validation_frames": [
+      2510,
+      3450
+    ],
+    "test_frames": [
+      3451,
+      6273
+    ]
+  },
+  "fine_tuning": true,
+  "train_imgsz": 1280,
+  "train_epochs": 40,
+  "train_stride": 5,
+  "val_stride": 5,
+  "ultralytics": "8.3.161",
+  "motmetrics": "1.4.0",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "manual_count_file_present": false
+}

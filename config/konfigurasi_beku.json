@@ -1,0 +1,22 @@
+{
+  "model": "fine_tuned",
+  "weights": "/content/drive/MyDrive/Dataset Kendaraan Depan Kampus UHO/HASIL_PENELITIAN_UHO/20261215_204016_391880/training/domain_yolov8m/weights/best.pt",
+  "tracker": {
+    "name": "stabil",
+    "low": 0.08,
+    "high": 0.3,
+    "new": 0.3,
+    "buffer_seconds": 1.5,
+    "match": 0.75,
+    "fuse_score": true
+  },
+  "det_conf": 0.25,
+  "validation_frames": [
+    2510,
+    3450
+  ],
+  "test_frames": [
+    3451,
+    6273
+  ]
+}
